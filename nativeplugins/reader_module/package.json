@@ -1,0 +1,22 @@
+{
+	"name": "reader_module",
+	"id": "reader_module",
+	"version": "1",
+	"description": "描述信息",
+	"_dp_type": "nativeplugin",
+	"_dp_nativeplugin": {
+		"android": {
+			"plugins": [{
+				"type": "module",
+				"name": "reader_module",
+				"class": "io.lckj.uniplugin.ReaderModule"
+			}],
+			"abis": [
+				"armeabi-v7a",
+				"arm64-v8a"
+			],
+			"integrateType": "aar",
+			"minSdkVersion" : 15
+		}
+	}
+}
